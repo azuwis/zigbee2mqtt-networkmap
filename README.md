@@ -123,7 +123,7 @@ And then refresh the browser.
 
 A: The names showed in the map are given by Zigbee2mqtt, you need to configure
 Zigbee2mqtt to customize them, see
-https://www.zigbee2mqtt.io/guide/configuration/devices-groups.html#common-device-options for the
+https://www.zigbee2mqtt.io/guide/configuration/devices-groups.html#generic-device-options for the
 `friendly_name` option.
 
 Additionaly, HomeAssistant will automatically use the same names when MQTT auto
@@ -136,9 +136,9 @@ A: Use the `css` option to override default styles. The default CSS can be found
 at [`src/components/Zigbee2mqttNetworkmap.vue`](src/components/Zigbee2mqttNetworkmap.vue)
 (look for the `<v-style>` block). Main CSS classes and variables:
 
-- `.node` / `.link` / `.node-label` / `.link-label` — graph elements
-- `.node.coordinator` / `.node.router` — node type styling
-- `--zigbee2mqtt-networkmap-*` — CSS custom properties for colors (see example above)
+- `.node` / `.link` / `.node-label` / `.link-label`: graph elements
+- `.node.coordinator` / `.node.router`: node type styling
+- `--zigbee2mqtt-networkmap-*`: CSS custom properties for colors (see example above)
 
 For example, to make LQI numbers smaller without affecting node labels:
 
