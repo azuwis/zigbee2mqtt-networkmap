@@ -40,6 +40,6 @@ builtins.mapAttrs
   {
     nixpkgs = {
       url = "https://github.com/NixOS/nixpkgs";
-      ref = "nixos-26.05";
+      ref = "nixpkgs-26.11";
     };
   }
