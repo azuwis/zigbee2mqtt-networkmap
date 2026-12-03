@@ -1,5 +1,11 @@
 # Changelog
 
+#### [0.13.1] - 2026-12-03
+
+* Update Vue to 3.5.47 and dev dependencies
+* CI: use hestia for the Nix binary cache
+* Docs: fix Zigbee2mqtt device options anchor and formatting
+
 #### [0.13.0] - 2026-05-21
 
 * Click node to toggle highlight of connected nodes/links, support multi-select, click background to reset
