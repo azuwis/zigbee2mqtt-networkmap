@@ -32,7 +32,7 @@ let
 
       offlineCache = fetchYarnDeps {
         inherit (finalAttrs) src;
-        hash = "sha256-doRngIdZI8QOfU2puZRRrylCoiU0vqVq+325gDYUW0M=";
+        hash = "sha256-jYSdomm0WBGvYRG3zectF1qlN/ASQmK40oEAXU3kwnQ=";
       };
 
       nativeBuildInputs = [
@@ -85,7 +85,7 @@ let
           runHook postInstall
         '';
 
-        outputHash = "sha256-d8pACPwyjMnHUHMHWCVFKzssQOvRxHW7lG6qyjrK5/k=";
+        outputHash = "sha256-gwNy0eeB8H6diueT/D/BQcyW3y7RtNgIlTz01QhxPoc=";
         outputHashAlgo = "sha256";
         outputHashMode = "recursive";
       });
