@@ -25,11 +25,6 @@ jobs:
       # REST cache deletes need actions:write.
       actions: write
     steps:
-      - uses: azuwis/actions/nix@main
-      # https://github.com/Mic92/hestia/pull/200
-      - uses: azuwis/hestia@cd7191ca0c9af4324c873d4327de7a5cc11bd360 # v3.2.0
-      - name: Run garbage collection
-        run: |
-          "${HESTIA_BIN}" gc ${{ inputs.dry-run && '--dry-run' || '' }}
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
+      - uses: Mic92/hestia/gc@3810628b712e04690a9b526954d6036ed3240410 # v3.2.0
+        with:
+          dry-run: ${{ inputs.dry-run }}
