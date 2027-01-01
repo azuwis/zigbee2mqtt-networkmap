@@ -18,7 +18,7 @@
     "eslint-plugin-vue": "^10.14.0",
     "globals": "^17.15.1",
     "lit-element": "^4.0.0",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vue-eslint-parser": "^10.5.1"
   }
 }
