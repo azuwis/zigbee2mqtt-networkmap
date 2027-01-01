@@ -32,7 +32,7 @@ let
 
       offlineCache = fetchYarnDeps {
         inherit (finalAttrs) src;
-        hash = "sha256-s+luQH7sQyp3g2NY49AWL886Z8znPn15MCVmOTgjjCw=";
+        hash = "sha256-SmhZ6b6OOyRsPrbCrJZPyMabJLYwM3HWFfegOv/e9bg=";
       };
 
       nativeBuildInputs = [
